@@ -1,11 +1,11 @@
 +++
-title = "Sharkadelic Storefront"
+title = "Toyhouse Storefront"
 date = 2021-10-06
 [taxonomies]
 tags=["Personal","Freelance"]
 [extra]
 cover = "projects/toyhouse/image.png"
-gloss = "An assortment of web design projects created independently for Toyhouse users."
+gloss = "An assortment of web design snippets created independently for Toyhouse users."
 +++
 
 ## What It Is
@@ -17,16 +17,16 @@ From 2021 to 2024, I was very active on Toyhouse and uploaded templates monthly 
 
 <div class="row g-0">
     <div class="col-lg-6 p-2">
-        <img class="w-100 mb-2" src="/projects/toyhouse/images/equinox.png">
+        <img class="w-100 mb-2" src="images/equinox.png">
     </div>
     <div class="col-lg-6 p-2">
-        <img class="w-100 mb-2" src="/projects/toyhouse/images/ghost.png">
+        <img class="w-100 mb-2" src="images/ghost.png">
     </div>
     <div class="col-lg-6 p-2">
-        <img class="w-100 mb-2" src="/projects/toyhouse/images/moushuu.png">
+        <img class="w-100 mb-2" src="images/moushuu.png">
     </div>
     <div class="col-lg-6 p-2">
-        <img class="w-100 mb-2" src="/projects/toyhouse/images/walkman.png">
+        <img class="w-100 mb-2" src="images/walkman.png">
     </div>
 </div>
 
@@ -34,20 +34,14 @@ I was also involved with the online Toyhouse coding community, in the form of on
 
 The nature of Bootstrap as a framework built for facilitating responsive website design is something that I really took in stride. Without this experience, I doubt that I would have placed the same importance on responsive design and accessibility as I do now within my personal web design projects.
 
-
-
-## Process
-I usually begin by planning out the basic layout 
+By far, the most important skill I learned and honed from my tenure on Toyhouse was how to present information in a simple and inviting way, to facilitate comprehension for the viewer
 
 ## Roles
 - **Web Designer**
+    - Designed and developed all 
 - **Storefront Owner & Manager**
 
-
-I designed and developed all templates shown as examples above and on my Toyhouse page.
-
 ## Tools
-
 - Visual Studio Code
 
 ## Relevant Links

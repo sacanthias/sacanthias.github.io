@@ -3,9 +3,9 @@ title = "designing UI - first forays"
 date = 2026-02-26
 slug = "eclogue-menus-design"
 +++
-An exploration and short walkthrough my design process for the menus in Sheep Protector.
+An exploration and short walkthrough my design process for the menus in Drover.
 <!--more-->
-As discussed [elsewhere](@/projects/eclogue/index.md) on my blog, 
+As discussed [elsewhere](@/projects/eclogue/index.md) on my blog, Drover
 
 Apart from project organization and creating our development blog, my primary role in this project was designing and implementing UI, which involved designing the layout of menus, modals, and loading screens.
 
@@ -33,6 +33,6 @@ When I was finished, the pause menu looked like this:
 ![[Pasted image 20260226115906.png]]
 
 Which, okay! It's nowhere near as refined as my first draft, but the idea is there. The text is mostly in the same place, but the buttons are not. This was a conscious decision I made due to the differences in interaction between KBM and controller. Currently, we're only really developing for KBM while keeping controller inputs in the back of our minds, so I decided that it'd be most useful to focus on KBM for our first build.
-## Final Thoughts
-This was one of my first forays into UI design, and I feel like my efforts were successful, incipient as my skills are. 
 
+## Final Thoughts
+This was one of my first forays into UI design for games, and I feel like my efforts were successful, as incipient as my skills are. 

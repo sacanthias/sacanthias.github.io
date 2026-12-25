@@ -24,7 +24,7 @@ The nature of our Game Design I class incentivized everyone to practice designin
 
 As a print-and-play game, our decisions did not have to be so greatly abstracted in a digital development environment, which led to very flexible changes in our core game loop if needed, at the detriment of not giving us that rigidity to really lock in design choices. Our scope tended to fluctuate throughout development as we tweaked the requirements for proper gameplay.
 
-While I believe that our overall efforts were successful and I'm proud of our final product, the issues that occurred during the development of this game really impacted our progress. I definitely feel as though I've learned from this experience, and I'm actively making smarter and more informed design and management choices in my [other](@/projects/eclogue/index.md) [projects](@/projects/echoes/index.md).
+While I believe that our overall efforts were successful and I'm proud of our final product, the issues that occurred during the development of this game really impacted our progress. I definitely feel as though I've learned from this experience, and I'm actively making smarter and more informed design and management choices in my [other](@/projects/eclogue/index.md) [projects](@/projects/smirrors/index.md).
 
 ## Roles
 - **Game Designer**

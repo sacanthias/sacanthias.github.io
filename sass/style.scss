@@ -172,8 +172,13 @@ hr{
         box-shadow: -1.5rem 1rem $tawny;
     }
 
+    .project-card-header{
+        background-color:$teal;
+    }
+
     .project-cover-img{
         min-height:250px;
+        object-fit: cover;
     }
 }
 

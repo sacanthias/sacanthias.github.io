@@ -16,7 +16,9 @@
     <div class="col p-3">
       <div class="d-flex flex-column project-card">
         {% if page.extra.cover %}
-            <img class="project-cover-img w-100" style="object-fit: cover;" src="{{ get_url(path=page.extra.cover | safe) }}">
+            <div class="project-card-header">
+              <img class="project-cover-img w-100" src="{{ get_url(path=page.extra.cover | safe) }}">
+            </div>
         {%endif%}
         
         <div class="p-3">

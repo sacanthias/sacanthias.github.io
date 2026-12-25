@@ -14,7 +14,7 @@
     <strong>
         {{ page.date | date(format="%b %Y") }}
         {% if page.extra.end_date %}
-            {{ page.extra.end_date | date(format="%b %Y") }}
+            - {{ page.extra.end_date | date(format="%b %Y") }}
         {% else %}
             - present
         {% endif %}
