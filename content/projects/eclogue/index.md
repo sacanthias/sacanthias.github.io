@@ -32,7 +32,7 @@ As team lead, I was responsible for organizing team meetings, delegating tasks t
     - Researched menus, pop-ups, and other ways to 
 - **Game Designer**
     - Designed core pillars for Drover, such as the 
-    - [Researched](@/blog/eclogue-inspo.md) and [implemented](@/blog)
+    - [Researched](@/blog/eclogue-inspo.md) and [implemented](@/blog/menus.md)
 - **Webmaster**
     - Created a development blog with Jekyll and GitHub Pages, with documentation to allow my teammates to add blog posts as they pleased
 

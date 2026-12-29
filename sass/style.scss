@@ -120,12 +120,12 @@ body{
 
 a{
     color:$teal;
-    text-decoration: none;
+    text-decoration: underline;
     transition: all 0.3s;
 
     &:hover{
         color:$muddy;
-        text-decoration: underline;
+        text-decoration: none;
     }
 
     &:visited{
@@ -196,6 +196,7 @@ hr{
             background-color: $body-bg;
             padding:0px 10px;
             margin:0px 10px;
+            text-decoration: none;
 
             &:hover{
                 text-decoration: none;

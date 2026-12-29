@@ -32,13 +32,11 @@ From 2021 to 2024, I was very active on Toyhouse and uploaded templates monthly 
 
 I was also involved with the online Toyhouse coding community, in the form of on-site forums and off-site specialty Discord servers, where I would aid and troubleshoot my peers' designs and code, as well as request assistance with my own.
 
-The nature of Bootstrap as a framework built for facilitating responsive website design is something that I really took in stride. Without this experience, I doubt that I would have placed the same importance on responsive design and accessibility as I do now within my personal web design projects.
-
-By far, the most important skill I learned and honed from my tenure on Toyhouse was how to present information in a simple and inviting way, to facilitate comprehension for the viewer
+The nature of Bootstrap as a framework built for facilitating responsive website design is something that I really took in stride. Without this experience, I doubt that I would have placed the same importance on responsive design and accessibility as I do now within my personal web design projects. By far, the most important skill I learned and honed from my tenure on Toyhouse was how to present information in a simple and inviting way, to facilitate comprehension for the viewer and keep their interest through visual flair.
 
 ## Roles
 - **Web Designer**
-    - Designed and developed all 
+    - Designed and developed all layouts and templates
 - **Storefront Owner & Manager**
 
 ## Tools
@@ -46,3 +44,4 @@ By far, the most important skill I learned and honed from my tenure on Toyhouse 
 
 ## Relevant Links
 [Toyhouse Page](https://toyhou.se/sharkadelic/)
+[Ko-fi](https://example.com)
