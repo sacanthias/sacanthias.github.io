@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title> - Programming</title>
+    <link rel="self" type="application/atom+xml" href="https://sacanthias.github.io/tags/programming/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://sacanthias.github.io"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-01-17T00:00:00+00:00</updated>
+    <id>https://sacanthias.github.io/tags/programming/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Smoke &amp; Mirrors</title>
+        <published>2026-01-17T00:00:00+00:00</published>
+        <updated>2026-01-17T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://sacanthias.github.io/projects/smirrors/"/>
+        <id>https://sacanthias.github.io/projects/smirrors/</id>
+        
+        <content type="html" xml:base="https://sacanthias.github.io/projects/smirrors/">&lt;h2 id=&quot;what-it-is&quot;&gt;What It Is&lt;&#x2F;h2&gt;
+&lt;div class=&quot;row g-0&quot;&gt;
+    &lt;div class=&quot;col-md-6 p-2&quot;&gt;&lt;img class=&quot;w-100 mb-2&quot; src=&quot;images&#x2F;smirrors_2.jpg&quot;&gt;&lt;&#x2F;div&gt;
+    &lt;div class=&quot;col-md-6 p-2&quot;&gt;&lt;img class=&quot;w-100 mb-2&quot; src=&quot;images&#x2F;smirrors_3.jpg&quot;&gt;&lt;&#x2F;div&gt;
+&lt;&#x2F;div&gt;
+&lt;p&gt;Smoke &amp;amp; Mirrors is a single-player, 2D sandbox-like where the player is able to create their own scene using theater props, which, when viewed from the audience side, reveals a different view of their creation. Through play, the player is able to reconcile with the differences between their perception of the world and how others may perceive it.&lt;&#x2F;p&gt;
+&lt;p&gt;Smoke &amp;amp; Mirrors was my primary project on echoes, which is a student-run, faculty-led vertically integrated project at RIT, where students like myself are able to utilize the skills learned through coursework in real-world contexts, working within teams using &lt;a href=&quot;https:&#x2F;&#x2F;www.atlassian.com&#x2F;agile&#x2F;project-management&quot;&gt;Agile methodology&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h1 id=&quot;development&quot;&gt;Development&lt;&#x2F;h1&gt;
+&lt;p&gt;I initially conceptualized Smoke &amp;amp; Mirrors as a 2D puzzler, where the player was tasked with deciphering a scene in a shadow puppet theater while the puppets in the performance attempted to deceive and fool the player. This initial idea was based on differing perspectives, in that one&#x27;s view of the world is shaped by their personal biases and is not wholly reflective of an objective reality. For my first semester on Smoke &amp;amp; Mirrors, I worked as a general artist for the team, which encapsulated roles such as asset designer, concept artist, and
+I explore this process more from my perspective as a visual concept artist in &lt;a href=&quot;https:&#x2F;&#x2F;sacanthias.github.io&#x2F;blog&#x2F;echoes-workflow&#x2F;&quot;&gt;this blog post&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;p&gt;Below are some examples of the asset work that I was responsible for:&lt;&#x2F;p&gt;
+&lt;div class=&quot;row g-0&quot;&gt;
+    &lt;div class=&quot;col-lg-3 col-md-6 p-2&quot;&gt;
+        &lt;img class=&quot;w-100 mb-2&quot; src=&quot;images&#x2F;bow_prop.png&quot;&gt;
+    &lt;&#x2F;div&gt;
+    &lt;div class=&quot;col-lg-3 col-md-6 p-2&quot;&gt;
+        &lt;img class=&quot;w-100 mb-2&quot; src=&quot;images&#x2F;crown_prop.png&quot;&gt;
+    &lt;&#x2F;div&gt;
+    &lt;div class=&quot;col-lg-3 col-md-6 p-2&quot;&gt;
+        &lt;img class=&quot;w-100 mb-2&quot; src=&quot;images&#x2F;sun_prop.png&quot;&gt;
+    &lt;&#x2F;div&gt;
+    &lt;div class=&quot;col-lg-3 col-md-6 p-2&quot;&gt;
+        &lt;img class=&quot;w-100 mb-2&quot; src=&quot;images&#x2F;moon_prop.png&quot;&gt;
+    &lt;&#x2F;div&gt;
+&lt;&#x2F;div&gt;
+&lt;p&gt;The following semester was marked by my transition from a purely&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;roles&quot;&gt;Roles&lt;&#x2F;h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Game Designer
+&lt;ul&gt;
+&lt;li&gt;Conceptualized and pitched the initial form of the game&lt;&#x2F;li&gt;
+&lt;li&gt;Researched and iteratively designed on the concept along with team members&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;&#x2F;li&gt;
+&lt;li&gt;2D Artist
+&lt;ul&gt;
+&lt;li&gt;Drafted moodboards and concept art for the visual direction of the game&lt;&#x2F;li&gt;
+&lt;li&gt;Created concept art for planning gameplay features and visual layout&lt;&#x2F;li&gt;
+&lt;li&gt;Created 2D assets for props&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;&#x2F;li&gt;
+&lt;li&gt;Technical Artist
+&lt;ul&gt;
+&lt;li&gt;Implemented post-processing effects in Unity&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;&#x2F;li&gt;
+&lt;li&gt;UI&#x2F;UX Developer
+&lt;ul&gt;
+&lt;li&gt;Implemented UI system in Unity using CanvasUI&lt;&#x2F;li&gt;
+&lt;li&gt;Selected fonts to match the game&#x27;s aesthetic&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h2 id=&quot;tools-used&quot;&gt;Tools Used&lt;&#x2F;h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Unity&lt;&#x2F;li&gt;
+&lt;li&gt;Microsoft Visual Studio&lt;&#x2F;li&gt;
+&lt;li&gt;Clip Studio Paint Pro&lt;&#x2F;li&gt;
+&lt;li&gt;Github
+&lt;ul&gt;
+&lt;li&gt;Project Board&lt;&#x2F;li&gt;
+&lt;li&gt;Wiki&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h2 id=&quot;relevant-links&quot;&gt;Relevant Links&lt;&#x2F;h2&gt;
+&lt;p&gt;&lt;a href=&quot;https:&#x2F;&#x2F;www.echoes-vip.org&#x2F;themes&#x2F;resonant-voices&#x2F;smoke-and-mirrors&quot;&gt;echoes website page&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+</content>
+        
+    </entry>
+</feed>
